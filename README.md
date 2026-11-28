@@ -189,3 +189,4 @@
 | 187 | [Reorganize String](./LeetCode/Medium/Reorganize%20String) | [LeetCode](https://leetcode.com/problems/reorganize-string/) | Medium | 28 Nov 2026 | 06:54 pm |
 | 188 | [Hand of Straights](./LeetCode/Medium/Hand%20of%20Straights) | [LeetCode](https://leetcode.com/problems/hand-of-straights/) | Medium | 28 Nov 2026 | 07:00 pm |
 | 189 | [Furthest Building You Can Reach](./LeetCode/Medium/Furthest%20Building%20You%20Can%20Reach) | [LeetCode](https://leetcode.com/problems/furthest-building-you-can-reach/) | Medium | 28 Nov 2026 | 08:02 pm |
+| 190 | [Smallest Number in Infinite Set](./LeetCode/Medium/Smallest%20Number%20in%20Infinite%20Set) | [LeetCode](https://leetcode.com/problems/smallest-number-in-infinite-set/) | Medium | 28 Nov 2026 | 08:02 pm |
