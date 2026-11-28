@@ -1,12 +1,12 @@
 {
-  "totalSolved": 188,
+  "totalSolved": 189,
   "currentStreak": 1,
   "maxStreak": 10,
   "lastSyncDate": "2026-11-28",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 113,
+    "medium": 114,
     "hard": 0,
     "basic": 0
   },
@@ -198,7 +198,8 @@
     "LeetCode_K_Closest_Points_to_Origin": true,
     "LeetCode_Task_Scheduler": true,
     "LeetCode_Reorganize_String": true,
-    "LeetCode_Hand_of_Straights": true
+    "LeetCode_Hand_of_Straights": true,
+    "LeetCode_Furthest_Building_You_Can_Reach": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -257,13 +258,14 @@
     "2026-11-19": 1,
     "2026-11-20": 1,
     "2026-11-23": 3,
-    "2026-11-28": 5
+    "2026-11-28": 6
   },
   "todayProblems": [
     "Kth Largest Element in an Array",
     "K Closest Points to Origin",
     "Task Scheduler",
     "Reorganize String",
-    "Hand of Straights"
+    "Hand of Straights",
+    "Furthest Building You Can Reach"
   ]
 }
