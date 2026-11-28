@@ -1,12 +1,12 @@
 {
-  "totalSolved": 184,
+  "totalSolved": 185,
   "currentStreak": 1,
   "maxStreak": 10,
   "lastSyncDate": "2026-11-28",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 109,
+    "medium": 110,
     "hard": 0,
     "basic": 0
   },
@@ -194,7 +194,8 @@
     "LeetCode_Count_Square_Submatrices_with_All_Ones": true,
     "LeetCode_Matrix_Block_Sum": true,
     "LeetCode_Diagonal_Traverse": true,
-    "LeetCode_Kth_Largest_Element_in_an_Array": true
+    "LeetCode_Kth_Largest_Element_in_an_Array": true,
+    "LeetCode_K_Closest_Points_to_Origin": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -253,9 +254,10 @@
     "2026-11-19": 1,
     "2026-11-20": 1,
     "2026-11-23": 3,
-    "2026-11-28": 1
+    "2026-11-28": 2
   },
   "todayProblems": [
-    "Kth Largest Element in an Array"
+    "Kth Largest Element in an Array",
+    "K Closest Points to Origin"
   ]
 }
