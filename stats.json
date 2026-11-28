@@ -1,12 +1,12 @@
 {
-  "totalSolved": 190,
+  "totalSolved": 191,
   "currentStreak": 1,
   "maxStreak": 10,
   "lastSyncDate": "2026-11-28",
-  "todayCount": 7,
+  "todayCount": 8,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 115,
+    "medium": 116,
     "hard": 0,
     "basic": 0
   },
@@ -200,7 +200,8 @@
     "LeetCode_Reorganize_String": true,
     "LeetCode_Hand_of_Straights": true,
     "LeetCode_Furthest_Building_You_Can_Reach": true,
-    "LeetCode_Smallest_Number_in_Infinite_Set": true
+    "LeetCode_Smallest_Number_in_Infinite_Set": true,
+    "LeetCode_Seat_Reservation_Manager": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -259,7 +260,7 @@
     "2026-11-19": 1,
     "2026-11-20": 1,
     "2026-11-23": 3,
-    "2026-11-28": 7
+    "2026-11-28": 8
   },
   "todayProblems": [
     "Kth Largest Element in an Array",
@@ -268,6 +269,7 @@
     "Reorganize String",
     "Hand of Straights",
     "Furthest Building You Can Reach",
-    "Smallest Number in Infinite Set"
+    "Smallest Number in Infinite Set",
+    "Seat Reservation Manager"
   ]
 }
