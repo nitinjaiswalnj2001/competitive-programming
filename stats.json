@@ -1,12 +1,12 @@
 {
-  "totalSolved": 183,
+  "totalSolved": 184,
   "currentStreak": 1,
   "maxStreak": 10,
-  "lastSyncDate": "2026-11-23",
-  "todayCount": 3,
+  "lastSyncDate": "2026-11-28",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 108,
+    "medium": 109,
     "hard": 0,
     "basic": 0
   },
@@ -193,7 +193,8 @@
     "LeetCode_Kth_Smallest_Element_in_a_Sorted_Matrix": true,
     "LeetCode_Count_Square_Submatrices_with_All_Ones": true,
     "LeetCode_Matrix_Block_Sum": true,
-    "LeetCode_Diagonal_Traverse": true
+    "LeetCode_Diagonal_Traverse": true,
+    "LeetCode_Kth_Largest_Element_in_an_Array": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -251,11 +252,10 @@
     "2026-11-18": 4,
     "2026-11-19": 1,
     "2026-11-20": 1,
-    "2026-11-23": 3
+    "2026-11-23": 3,
+    "2026-11-28": 1
   },
   "todayProblems": [
-    "Count Square Submatrices with All Ones",
-    "Matrix Block Sum",
-    "Diagonal Traverse"
+    "Kth Largest Element in an Array"
   ]
 }
