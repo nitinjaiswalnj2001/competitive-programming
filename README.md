@@ -193,3 +193,4 @@
 | 191 | [Seat Reservation Manager](./LeetCode/Medium/Seat%20Reservation%20Manager) | [LeetCode](https://leetcode.com/problems/seat-reservation-manager/) | Medium | 28 Nov 2026 | 08:28 pm |
 | 192 | [Single-Threaded CPU](./LeetCode/Medium/Single-Threaded%20CPU) | [LeetCode](https://leetcode.com/problems/single-threaded-cpu/) | Medium | 29 Nov 2026 | 11:11 am |
 | 193 | [Jump Game](./LeetCode/Medium/Jump%20Game) | [LeetCode](https://leetcode.com/problems/jump-game/) | Medium | 02 Dec 2026 | 12:24 pm |
+| 194 | [Jump Game II](./LeetCode/Medium/Jump%20Game%20II) | [LeetCode](https://leetcode.com/problems/jump-game-ii/) | Medium | 02 Dec 2026 | 12:24 pm |
