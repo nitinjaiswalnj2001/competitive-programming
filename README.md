@@ -194,3 +194,4 @@
 | 192 | [Single-Threaded CPU](./LeetCode/Medium/Single-Threaded%20CPU) | [LeetCode](https://leetcode.com/problems/single-threaded-cpu/) | Medium | 29 Nov 2026 | 11:11 am |
 | 193 | [Jump Game](./LeetCode/Medium/Jump%20Game) | [LeetCode](https://leetcode.com/problems/jump-game/) | Medium | 02 Dec 2026 | 12:24 pm |
 | 194 | [Jump Game II](./LeetCode/Medium/Jump%20Game%20II) | [LeetCode](https://leetcode.com/problems/jump-game-ii/) | Medium | 02 Dec 2026 | 12:24 pm |
+| 195 | [Gas Station](./LeetCode/Medium/Gas%20Station) | [LeetCode](https://leetcode.com/problems/gas-station/) | Medium | 02 Dec 2026 | 04:03 pm |
