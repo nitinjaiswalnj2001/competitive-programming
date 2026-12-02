@@ -1,12 +1,12 @@
 {
-  "totalSolved": 192,
-  "currentStreak": 2,
+  "totalSolved": 193,
+  "currentStreak": 1,
   "maxStreak": 10,
-  "lastSyncDate": "2026-11-29",
+  "lastSyncDate": "2026-12-02",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 117,
+    "medium": 118,
     "hard": 0,
     "basic": 0
   },
@@ -202,7 +202,8 @@
     "LeetCode_Furthest_Building_You_Can_Reach": true,
     "LeetCode_Smallest_Number_in_Infinite_Set": true,
     "LeetCode_Seat_Reservation_Manager": true,
-    "LeetCode_Single-Threaded_CPU": true
+    "LeetCode_Single-Threaded_CPU": true,
+    "LeetCode_Jump_Game": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -262,9 +263,10 @@
     "2026-11-20": 1,
     "2026-11-23": 3,
     "2026-11-28": 8,
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-12-02": 1
   },
   "todayProblems": [
-    "Single-Threaded CPU"
+    "Jump Game"
   ]
 }
