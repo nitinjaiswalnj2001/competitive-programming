@@ -1,12 +1,12 @@
 {
-  "totalSolved": 195,
+  "totalSolved": 196,
   "currentStreak": 1,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-02",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 120,
+    "medium": 121,
     "hard": 0,
     "basic": 0
   },
@@ -205,7 +205,8 @@
     "LeetCode_Single-Threaded_CPU": true,
     "LeetCode_Jump_Game": true,
     "LeetCode_Jump_Game_II": true,
-    "LeetCode_Gas_Station": true
+    "LeetCode_Gas_Station": true,
+    "LeetCode_Partition_Labels": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -266,11 +267,12 @@
     "2026-11-23": 3,
     "2026-11-28": 8,
     "2026-11-29": 1,
-    "2026-12-02": 3
+    "2026-12-02": 4
   },
   "todayProblems": [
     "Jump Game",
     "Jump Game II",
-    "Gas Station"
+    "Gas Station",
+    "Partition Labels"
   ]
 }
