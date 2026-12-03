@@ -201,3 +201,4 @@
 | 199 | [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) | [LeetCode](https://leetcode.com/problems/maximum-subarray/) | Medium | 04 Dec 2026 | 12:42 am |
 | 200 | [Maximum Sum Circular Subarray](./LeetCode/Medium/Maximum%20Sum%20Circular%20Subarray) | [LeetCode](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | 04 Dec 2026 | 12:42 am |
 | 201 | [Minimum Deletions to Make Character Frequencies Unique](./LeetCode/Medium/Minimum%20Deletions%20to%20Make%20Character%20Frequencies%20Unique) | [LeetCode](https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/) | Medium | 04 Dec 2026 | 12:46 am |
+| 202 | [Dota2 Senate](./LeetCode/Medium/Dota2%20Senate) | [LeetCode](https://leetcode.com/problems/dota2-senate/) | Medium | 04 Dec 2026 | 12:56 am |
