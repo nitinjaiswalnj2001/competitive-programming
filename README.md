@@ -196,3 +196,4 @@
 | 194 | [Jump Game II](./LeetCode/Medium/Jump%20Game%20II) | [LeetCode](https://leetcode.com/problems/jump-game-ii/) | Medium | 02 Dec 2026 | 12:24 pm |
 | 195 | [Gas Station](./LeetCode/Medium/Gas%20Station) | [LeetCode](https://leetcode.com/problems/gas-station/) | Medium | 02 Dec 2026 | 04:03 pm |
 | 196 | [Partition Labels](./LeetCode/Medium/Partition%20Labels) | [LeetCode](https://leetcode.com/problems/partition-labels/) | Medium | 02 Dec 2026 | 04:18 pm |
+| 197 | [Valid Parenthesis String](./LeetCode/Medium/Valid%20Parenthesis%20String) | [LeetCode](https://leetcode.com/problems/valid-parenthesis-string/) | Medium | 03 Dec 2026 | 11:51 pm |
