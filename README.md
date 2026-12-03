@@ -197,3 +197,4 @@
 | 195 | [Gas Station](./LeetCode/Medium/Gas%20Station) | [LeetCode](https://leetcode.com/problems/gas-station/) | Medium | 02 Dec 2026 | 04:03 pm |
 | 196 | [Partition Labels](./LeetCode/Medium/Partition%20Labels) | [LeetCode](https://leetcode.com/problems/partition-labels/) | Medium | 02 Dec 2026 | 04:18 pm |
 | 197 | [Valid Parenthesis String](./LeetCode/Medium/Valid%20Parenthesis%20String) | [LeetCode](https://leetcode.com/problems/valid-parenthesis-string/) | Medium | 03 Dec 2026 | 11:51 pm |
+| 198 | [Merge Triplets to Form Target Triplet](./LeetCode/Medium/Merge%20Triplets%20to%20Form%20Target%20Triplet) | [LeetCode](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | Medium | 03 Dec 2026 | 11:56 pm |

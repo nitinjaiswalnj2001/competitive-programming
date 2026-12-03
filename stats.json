@@ -1,12 +1,12 @@
 {
-  "totalSolved": 197,
+  "totalSolved": 198,
   "currentStreak": 2,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-03",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 122,
+    "medium": 123,
     "hard": 0,
     "basic": 0
   },
@@ -207,7 +207,8 @@
     "LeetCode_Jump_Game_II": true,
     "LeetCode_Gas_Station": true,
     "LeetCode_Partition_Labels": true,
-    "LeetCode_Valid_Parenthesis_String": true
+    "LeetCode_Valid_Parenthesis_String": true,
+    "LeetCode_Merge_Triplets_to_Form_Target_Triplet": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -269,9 +270,10 @@
     "2026-11-28": 8,
     "2026-11-29": 1,
     "2026-12-02": 4,
-    "2026-12-03": 1
+    "2026-12-03": 2
   },
   "todayProblems": [
-    "Valid Parenthesis String"
+    "Valid Parenthesis String",
+    "Merge Triplets to Form Target Triplet"
   ]
 }
