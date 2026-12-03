@@ -200,3 +200,4 @@
 | 198 | [Merge Triplets to Form Target Triplet](./LeetCode/Medium/Merge%20Triplets%20to%20Form%20Target%20Triplet) | [LeetCode](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | Medium | 03 Dec 2026 | 11:56 pm |
 | 199 | [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) | [LeetCode](https://leetcode.com/problems/maximum-subarray/) | Medium | 04 Dec 2026 | 12:42 am |
 | 200 | [Maximum Sum Circular Subarray](./LeetCode/Medium/Maximum%20Sum%20Circular%20Subarray) | [LeetCode](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | 04 Dec 2026 | 12:42 am |
+| 201 | [Minimum Deletions to Make Character Frequencies Unique](./LeetCode/Medium/Minimum%20Deletions%20to%20Make%20Character%20Frequencies%20Unique) | [LeetCode](https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/) | Medium | 04 Dec 2026 | 12:46 am |

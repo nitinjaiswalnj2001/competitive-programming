@@ -1,12 +1,12 @@
 {
-  "totalSolved": 200,
+  "totalSolved": 201,
   "currentStreak": 3,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-04",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 125,
+    "medium": 126,
     "hard": 0,
     "basic": 0
   },
@@ -210,7 +210,8 @@
     "LeetCode_Valid_Parenthesis_String": true,
     "LeetCode_Merge_Triplets_to_Form_Target_Triplet": true,
     "LeetCode_Maximum_Subarray": true,
-    "LeetCode_Maximum_Sum_Circular_Subarray": true
+    "LeetCode_Maximum_Sum_Circular_Subarray": true,
+    "LeetCode_Minimum_Deletions_to_Make_Character_Frequencies_Unique": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -273,10 +274,11 @@
     "2026-11-29": 1,
     "2026-12-02": 4,
     "2026-12-03": 2,
-    "2026-12-04": 2
+    "2026-12-04": 3
   },
   "todayProblems": [
     "Maximum Subarray",
-    "Maximum Sum Circular Subarray"
+    "Maximum Sum Circular Subarray",
+    "Minimum Deletions to Make Character Frequencies Unique"
   ]
 }
