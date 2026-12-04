@@ -204,3 +204,4 @@
 | 202 | [Dota2 Senate](./LeetCode/Medium/Dota2%20Senate) | [LeetCode](https://leetcode.com/problems/dota2-senate/) | Medium | 04 Dec 2026 | 12:56 am |
 | 203 | [Implement Trie (Prefix Tree)](./LeetCode/Medium/Implement%20Trie%20(Prefix%20Tree)) | [LeetCode](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | 04 Dec 2026 | 06:29 pm |
 | 204 | [Design Add and Search Words Data Structure](./LeetCode/Medium/Design%20Add%20and%20Search%20Words%20Data%20Structure) | [LeetCode](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | 04 Dec 2026 | 11:46 pm |
+| 205 | [Replace Words](./LeetCode/Medium/Replace%20Words) | [LeetCode](https://leetcode.com/problems/replace-words/) | Medium | 05 Dec 2026 | 12:13 am |
