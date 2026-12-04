@@ -1,12 +1,12 @@
 {
-  "totalSolved": 203,
+  "totalSolved": 204,
   "currentStreak": 3,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-04",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 128,
+    "medium": 129,
     "hard": 0,
     "basic": 0
   },
@@ -213,7 +213,8 @@
     "LeetCode_Maximum_Sum_Circular_Subarray": true,
     "LeetCode_Minimum_Deletions_to_Make_Character_Frequencies_Unique": true,
     "LeetCode_Dota2_Senate": true,
-    "LeetCode_Implement_Trie_(Prefix_Tree)": true
+    "LeetCode_Implement_Trie_(Prefix_Tree)": true,
+    "LeetCode_Design_Add_and_Search_Words_Data_Structure": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -276,13 +277,14 @@
     "2026-11-29": 1,
     "2026-12-02": 4,
     "2026-12-03": 2,
-    "2026-12-04": 5
+    "2026-12-04": 6
   },
   "todayProblems": [
     "Maximum Subarray",
     "Maximum Sum Circular Subarray",
     "Minimum Deletions to Make Character Frequencies Unique",
     "Dota2 Senate",
-    "Implement Trie (Prefix Tree)"
+    "Implement Trie (Prefix Tree)",
+    "Design Add and Search Words Data Structure"
   ]
 }
