@@ -1,12 +1,12 @@
 {
-  "totalSolved": 206,
-  "currentStreak": 1,
+  "totalSolved": 207,
+  "currentStreak": 2,
   "maxStreak": 10,
-  "lastSyncDate": "2026-12-07",
+  "lastSyncDate": "2026-12-08",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 131,
+    "medium": 132,
     "hard": 0,
     "basic": 0
   },
@@ -216,7 +216,8 @@
     "LeetCode_Implement_Trie_(Prefix_Tree)": true,
     "LeetCode_Design_Add_and_Search_Words_Data_Structure": true,
     "LeetCode_Replace_Words": true,
-    "LeetCode_Map_Sum_Pairs": true
+    "LeetCode_Map_Sum_Pairs": true,
+    "LeetCode_Extra_Characters_in_a_String": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -281,9 +282,10 @@
     "2026-12-03": 2,
     "2026-12-04": 6,
     "2026-12-05": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
   },
   "todayProblems": [
-    "Map Sum Pairs"
+    "Extra Characters in a String"
   ]
 }

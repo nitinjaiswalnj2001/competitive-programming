@@ -206,3 +206,4 @@
 | 204 | [Design Add and Search Words Data Structure](./LeetCode/Medium/Design%20Add%20and%20Search%20Words%20Data%20Structure) | [LeetCode](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | 04 Dec 2026 | 11:46 pm |
 | 205 | [Replace Words](./LeetCode/Medium/Replace%20Words) | [LeetCode](https://leetcode.com/problems/replace-words/) | Medium | 05 Dec 2026 | 12:13 am |
 | 206 | [Map Sum Pairs](./LeetCode/Medium/Map%20Sum%20Pairs) | [LeetCode](https://leetcode.com/problems/map-sum-pairs/) | Medium | 07 Dec 2026 | 12:32 pm |
+| 207 | [Extra Characters in a String](./LeetCode/Medium/Extra%20Characters%20in%20a%20String) | [LeetCode](https://leetcode.com/problems/extra-characters-in-a-string/) | Medium | 08 Dec 2026 | 12:01 pm |
