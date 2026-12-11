@@ -214,3 +214,4 @@
 | 212 | [Number of Provinces](./LeetCode/Medium/Number%20of%20Provinces) | [LeetCode](https://leetcode.com/problems/number-of-provinces/) | Medium | 11 Dec 2026 | 07:07 pm |
 | 213 | [Accounts Merge](./LeetCode/Medium/Accounts%20Merge) | [LeetCode](https://leetcode.com/problems/accounts-merge/) | Medium | 11 Dec 2026 | 07:15 pm |
 | 214 | [Redundant Connection](./LeetCode/Medium/Redundant%20Connection) | [LeetCode](https://leetcode.com/problems/redundant-connection/) | Medium | 11 Dec 2026 | 08:19 pm |
+| 215 | [Find Eventual Safe States](./LeetCode/Medium/Find%20Eventual%20Safe%20States) | [LeetCode](https://leetcode.com/problems/find-eventual-safe-states/) | Medium | 11 Dec 2026 | 10:25 pm |
