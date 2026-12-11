@@ -1,12 +1,12 @@
 {
-  "totalSolved": 215,
-  "currentStreak": 1,
+  "totalSolved": 216,
+  "currentStreak": 2,
   "maxStreak": 10,
-  "lastSyncDate": "2026-12-11",
-  "todayCount": 4,
+  "lastSyncDate": "2026-12-12",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 140,
+    "medium": 141,
     "hard": 0,
     "basic": 0
   },
@@ -225,7 +225,8 @@
     "LeetCode_Number_of_Provinces": true,
     "LeetCode_Accounts_Merge": true,
     "LeetCode_Redundant_Connection": true,
-    "LeetCode_Find_Eventual_Safe_States": true
+    "LeetCode_Find_Eventual_Safe_States": true,
+    "LeetCode_Open_the_Lock": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -292,12 +293,10 @@
     "2026-12-05": 1,
     "2026-12-07": 1,
     "2026-12-08": 5,
-    "2026-12-11": 4
+    "2026-12-11": 4,
+    "2026-12-12": 1
   },
   "todayProblems": [
-    "Number of Provinces",
-    "Accounts Merge",
-    "Redundant Connection",
-    "Find Eventual Safe States"
+    "Open the Lock"
   ]
 }
