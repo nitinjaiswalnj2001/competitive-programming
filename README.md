@@ -213,3 +213,4 @@
 | 211 | [Zigzag Conversion](./LeetCode/Medium/Zigzag%20Conversion) | [LeetCode](https://leetcode.com/problems/zigzag-conversion/) | Medium | 08 Dec 2026 | 10:23 pm |
 | 212 | [Number of Provinces](./LeetCode/Medium/Number%20of%20Provinces) | [LeetCode](https://leetcode.com/problems/number-of-provinces/) | Medium | 11 Dec 2026 | 07:07 pm |
 | 213 | [Accounts Merge](./LeetCode/Medium/Accounts%20Merge) | [LeetCode](https://leetcode.com/problems/accounts-merge/) | Medium | 11 Dec 2026 | 07:15 pm |
+| 214 | [Redundant Connection](./LeetCode/Medium/Redundant%20Connection) | [LeetCode](https://leetcode.com/problems/redundant-connection/) | Medium | 11 Dec 2026 | 08:19 pm |
