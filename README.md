@@ -218,3 +218,4 @@
 | 216 | [Open the Lock](./LeetCode/Medium/Open%20the%20Lock) | [LeetCode](https://leetcode.com/problems/open-the-lock/) | Medium | 12 Dec 2026 | 12:50 am |
 | 217 | [Snakes and Ladders](./LeetCode/Medium/Snakes%20and%20Ladders) | [LeetCode](https://leetcode.com/problems/snakes-and-ladders/) | Medium | 13 Dec 2026 | 11:16 am |
 | 218 | [Shortest Path in Binary Matrix](./LeetCode/Medium/Shortest%20Path%20in%20Binary%20Matrix) | [LeetCode](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | Medium | 13 Dec 2026 | 11:17 am |
+| 219 | [All Paths From Source to Target](./LeetCode/Medium/All%20Paths%20From%20Source%20to%20Target) | [LeetCode](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | 13 Dec 2026 | 02:03 pm |

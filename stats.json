@@ -1,12 +1,12 @@
 {
-  "totalSolved": 218,
+  "totalSolved": 219,
   "currentStreak": 3,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-13",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 143,
+    "medium": 144,
     "hard": 0,
     "basic": 0
   },
@@ -228,7 +228,8 @@
     "LeetCode_Find_Eventual_Safe_States": true,
     "LeetCode_Open_the_Lock": true,
     "LeetCode_Snakes_and_Ladders": true,
-    "LeetCode_Shortest_Path_in_Binary_Matrix": true
+    "LeetCode_Shortest_Path_in_Binary_Matrix": true,
+    "LeetCode_All_Paths_From_Source_to_Target": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -297,10 +298,11 @@
     "2026-12-08": 5,
     "2026-12-11": 4,
     "2026-12-12": 1,
-    "2026-12-13": 2
+    "2026-12-13": 3
   },
   "todayProblems": [
     "Snakes and Ladders",
-    "Shortest Path in Binary Matrix"
+    "Shortest Path in Binary Matrix",
+    "All Paths From Source to Target"
   ]
 }
