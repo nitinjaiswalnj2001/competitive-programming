@@ -219,3 +219,4 @@
 | 217 | [Snakes and Ladders](./LeetCode/Medium/Snakes%20and%20Ladders) | [LeetCode](https://leetcode.com/problems/snakes-and-ladders/) | Medium | 13 Dec 2026 | 11:16 am |
 | 218 | [Shortest Path in Binary Matrix](./LeetCode/Medium/Shortest%20Path%20in%20Binary%20Matrix) | [LeetCode](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | Medium | 13 Dec 2026 | 11:17 am |
 | 219 | [All Paths From Source to Target](./LeetCode/Medium/All%20Paths%20From%20Source%20to%20Target) | [LeetCode](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | 13 Dec 2026 | 02:03 pm |
+| 220 | [Reorder Routes to Make All Paths Lead to the City Zero](./LeetCode/Medium/Reorder%20Routes%20to%20Make%20All%20Paths%20Lead%20to%20the%20City%20Zero) | [LeetCode](https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium | 13 Dec 2026 | 09:42 pm |
