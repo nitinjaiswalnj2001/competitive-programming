@@ -217,3 +217,4 @@
 | 215 | [Find Eventual Safe States](./LeetCode/Medium/Find%20Eventual%20Safe%20States) | [LeetCode](https://leetcode.com/problems/find-eventual-safe-states/) | Medium | 11 Dec 2026 | 10:25 pm |
 | 216 | [Open the Lock](./LeetCode/Medium/Open%20the%20Lock) | [LeetCode](https://leetcode.com/problems/open-the-lock/) | Medium | 12 Dec 2026 | 12:50 am |
 | 217 | [Snakes and Ladders](./LeetCode/Medium/Snakes%20and%20Ladders) | [LeetCode](https://leetcode.com/problems/snakes-and-ladders/) | Medium | 13 Dec 2026 | 11:16 am |
+| 218 | [Shortest Path in Binary Matrix](./LeetCode/Medium/Shortest%20Path%20in%20Binary%20Matrix) | [LeetCode](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | Medium | 13 Dec 2026 | 11:17 am |
