@@ -1,12 +1,12 @@
 {
-  "totalSolved": 221,
+  "totalSolved": 222,
   "currentStreak": 4,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-14",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 146,
+    "medium": 147,
     "hard": 0,
     "basic": 0
   },
@@ -231,7 +231,8 @@
     "LeetCode_Shortest_Path_in_Binary_Matrix": true,
     "LeetCode_All_Paths_From_Source_to_Target": true,
     "LeetCode_Reorder_Routes_to_Make_All_Paths_Lead_to_the_City_Zero": true,
-    "LeetCode_Binary_Search_Tree_Iterator": true
+    "LeetCode_Binary_Search_Tree_Iterator": true,
+    "LeetCode_Delete_Node_in_a_BST": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -301,9 +302,10 @@
     "2026-12-11": 4,
     "2026-12-12": 1,
     "2026-12-13": 4,
-    "2026-12-14": 1
+    "2026-12-14": 2
   },
   "todayProblems": [
-    "Binary Search Tree Iterator"
+    "Binary Search Tree Iterator",
+    "Delete Node in a BST"
   ]
 }
