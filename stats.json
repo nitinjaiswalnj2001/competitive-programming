@@ -1,12 +1,12 @@
 {
-  "totalSolved": 220,
-  "currentStreak": 3,
+  "totalSolved": 221,
+  "currentStreak": 4,
   "maxStreak": 10,
-  "lastSyncDate": "2026-12-13",
-  "todayCount": 4,
+  "lastSyncDate": "2026-12-14",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 145,
+    "medium": 146,
     "hard": 0,
     "basic": 0
   },
@@ -230,7 +230,8 @@
     "LeetCode_Snakes_and_Ladders": true,
     "LeetCode_Shortest_Path_in_Binary_Matrix": true,
     "LeetCode_All_Paths_From_Source_to_Target": true,
-    "LeetCode_Reorder_Routes_to_Make_All_Paths_Lead_to_the_City_Zero": true
+    "LeetCode_Reorder_Routes_to_Make_All_Paths_Lead_to_the_City_Zero": true,
+    "LeetCode_Binary_Search_Tree_Iterator": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -299,12 +300,10 @@
     "2026-12-08": 5,
     "2026-12-11": 4,
     "2026-12-12": 1,
-    "2026-12-13": 4
+    "2026-12-13": 4,
+    "2026-12-14": 1
   },
   "todayProblems": [
-    "Snakes and Ladders",
-    "Shortest Path in Binary Matrix",
-    "All Paths From Source to Target",
-    "Reorder Routes to Make All Paths Lead to the City Zero"
+    "Binary Search Tree Iterator"
   ]
 }
