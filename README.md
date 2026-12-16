@@ -228,3 +228,4 @@
 | 226 | [Maximum Level Sum of a Binary Tree](./LeetCode/Medium/Maximum%20Level%20Sum%20of%20a%20Binary%20Tree) | [LeetCode](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/) | Medium | 16 Dec 2026 | 08:13 pm |
 | 227 | [Deepest Leaves Sum](./LeetCode/Medium/Deepest%20Leaves%20Sum) | [LeetCode](https://leetcode.com/problems/deepest-leaves-sum/) | Medium | 16 Dec 2026 | 08:19 pm |
 | 228 | [Find Bottom Left Tree Value](./LeetCode/Medium/Find%20Bottom%20Left%20Tree%20Value) | [LeetCode](https://leetcode.com/problems/find-bottom-left-tree-value/) | Medium | 16 Dec 2026 | 08:29 pm |
+| 229 | [Maximum Binary Tree](./LeetCode/Medium/Maximum%20Binary%20Tree) | [LeetCode](https://leetcode.com/problems/maximum-binary-tree/) | Medium | 16 Dec 2026 | 08:33 pm |
