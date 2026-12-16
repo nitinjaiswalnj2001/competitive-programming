@@ -1,12 +1,12 @@
 {
-  "totalSolved": 223,
-  "currentStreak": 5,
+  "totalSolved": 224,
+  "currentStreak": 6,
   "maxStreak": 10,
-  "lastSyncDate": "2026-12-15",
+  "lastSyncDate": "2026-12-16",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 148,
+    "medium": 149,
     "hard": 0,
     "basic": 0
   },
@@ -233,7 +233,8 @@
     "LeetCode_Reorder_Routes_to_Make_All_Paths_Lead_to_the_City_Zero": true,
     "LeetCode_Binary_Search_Tree_Iterator": true,
     "LeetCode_Delete_Node_in_a_BST": true,
-    "LeetCode_Path_Sum_II": true
+    "LeetCode_Path_Sum_II": true,
+    "LeetCode_Sum_Root_to_Leaf_Numbers": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -304,9 +305,10 @@
     "2026-12-12": 1,
     "2026-12-13": 4,
     "2026-12-14": 2,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-16": 1
   },
   "todayProblems": [
-    "Path Sum II"
+    "Sum Root to Leaf Numbers"
   ]
 }
