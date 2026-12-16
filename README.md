@@ -226,3 +226,4 @@
 | 224 | [Sum Root to Leaf Numbers](./LeetCode/Medium/Sum%20Root%20to%20Leaf%20Numbers) | [LeetCode](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | Medium | 16 Dec 2026 | 07:53 pm |
 | 225 | [Pseudo-Palindromic Paths in a Binary Tree](./LeetCode/Medium/Pseudo-Palindromic%20Paths%20in%20a%20Binary%20Tree) | [LeetCode](https://leetcode.com/problems/pseudo-palindromic-paths-in-a-binary-tree/) | Medium | 16 Dec 2026 | 08:04 pm |
 | 226 | [Maximum Level Sum of a Binary Tree](./LeetCode/Medium/Maximum%20Level%20Sum%20of%20a%20Binary%20Tree) | [LeetCode](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/) | Medium | 16 Dec 2026 | 08:13 pm |
+| 227 | [Deepest Leaves Sum](./LeetCode/Medium/Deepest%20Leaves%20Sum) | [LeetCode](https://leetcode.com/problems/deepest-leaves-sum/) | Medium | 16 Dec 2026 | 08:19 pm |
