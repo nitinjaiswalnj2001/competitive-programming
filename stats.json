@@ -1,12 +1,12 @@
 {
-  "totalSolved": 224,
+  "totalSolved": 225,
   "currentStreak": 6,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-16",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 149,
+    "medium": 150,
     "hard": 0,
     "basic": 0
   },
@@ -234,7 +234,8 @@
     "LeetCode_Binary_Search_Tree_Iterator": true,
     "LeetCode_Delete_Node_in_a_BST": true,
     "LeetCode_Path_Sum_II": true,
-    "LeetCode_Sum_Root_to_Leaf_Numbers": true
+    "LeetCode_Sum_Root_to_Leaf_Numbers": true,
+    "LeetCode_Pseudo-Palindromic_Paths_in_a_Binary_Tree": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -306,9 +307,10 @@
     "2026-12-13": 4,
     "2026-12-14": 2,
     "2026-12-15": 1,
-    "2026-12-16": 1
+    "2026-12-16": 2
   },
   "todayProblems": [
-    "Sum Root to Leaf Numbers"
+    "Sum Root to Leaf Numbers",
+    "Pseudo-Palindromic Paths in a Binary Tree"
   ]
 }
