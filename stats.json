@@ -1,12 +1,12 @@
 {
-  "totalSolved": 229,
+  "totalSolved": 230,
   "currentStreak": 6,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-16",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 154,
+    "medium": 155,
     "hard": 0,
     "basic": 0
   },
@@ -239,7 +239,8 @@
     "LeetCode_Maximum_Level_Sum_of_a_Binary_Tree": true,
     "LeetCode_Deepest_Leaves_Sum": true,
     "LeetCode_Find_Bottom_Left_Tree_Value": true,
-    "LeetCode_Maximum_Binary_Tree": true
+    "LeetCode_Maximum_Binary_Tree": true,
+    "LeetCode_All_Nodes_Distance_K_in_Binary_Tree": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -311,7 +312,7 @@
     "2026-12-13": 4,
     "2026-12-14": 2,
     "2026-12-15": 1,
-    "2026-12-16": 6
+    "2026-12-16": 7
   },
   "todayProblems": [
     "Sum Root to Leaf Numbers",
@@ -319,6 +320,7 @@
     "Maximum Level Sum of a Binary Tree",
     "Deepest Leaves Sum",
     "Find Bottom Left Tree Value",
-    "Maximum Binary Tree"
+    "Maximum Binary Tree",
+    "All Nodes Distance K in Binary Tree"
   ]
 }
