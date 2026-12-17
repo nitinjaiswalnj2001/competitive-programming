@@ -1,12 +1,12 @@
 {
-  "totalSolved": 233,
+  "totalSolved": 234,
   "currentStreak": 7,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 158,
+    "medium": 159,
     "hard": 0,
     "basic": 0
   },
@@ -243,7 +243,8 @@
     "LeetCode_All_Nodes_Distance_K_in_Binary_Tree": true,
     "LeetCode_Combinations": true,
     "LeetCode_Combination_Sum_III": true,
-    "LeetCode_Restore_IP_Addresses": true
+    "LeetCode_Restore_IP_Addresses": true,
+    "LeetCode_Beautiful_Arrangement": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -316,9 +317,10 @@
     "2026-12-14": 2,
     "2026-12-15": 1,
     "2026-12-16": 9,
-    "2026-12-17": 1
+    "2026-12-17": 2
   },
   "todayProblems": [
-    "Restore IP Addresses"
+    "Restore IP Addresses",
+    "Beautiful Arrangement"
   ]
 }
