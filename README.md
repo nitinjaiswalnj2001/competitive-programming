@@ -232,3 +232,4 @@
 | 230 | [All Nodes Distance K in Binary Tree](./LeetCode/Medium/All%20Nodes%20Distance%20K%20in%20Binary%20Tree) | [LeetCode](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/) | Medium | 16 Dec 2026 | 08:39 pm |
 | 231 | [Combinations](./LeetCode/Medium/Combinations) | [LeetCode](https://leetcode.com/problems/combinations/) | Medium | 16 Dec 2026 | 10:38 pm |
 | 232 | [Combination Sum III](./LeetCode/Medium/Combination%20Sum%20III) | [LeetCode](https://leetcode.com/problems/combination-sum-iii/) | Medium | 16 Dec 2026 | 11:24 pm |
+| 233 | [Restore IP Addresses](./LeetCode/Medium/Restore%20IP%20Addresses) | [LeetCode](https://leetcode.com/problems/restore-ip-addresses/) | Medium | 17 Dec 2026 | 09:16 pm |

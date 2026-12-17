@@ -1,12 +1,12 @@
 {
-  "totalSolved": 232,
-  "currentStreak": 6,
+  "totalSolved": 233,
+  "currentStreak": 7,
   "maxStreak": 10,
-  "lastSyncDate": "2026-12-16",
-  "todayCount": 9,
+  "lastSyncDate": "2026-12-17",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 157,
+    "medium": 158,
     "hard": 0,
     "basic": 0
   },
@@ -242,7 +242,8 @@
     "LeetCode_Maximum_Binary_Tree": true,
     "LeetCode_All_Nodes_Distance_K_in_Binary_Tree": true,
     "LeetCode_Combinations": true,
-    "LeetCode_Combination_Sum_III": true
+    "LeetCode_Combination_Sum_III": true,
+    "LeetCode_Restore_IP_Addresses": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -314,17 +315,10 @@
     "2026-12-13": 4,
     "2026-12-14": 2,
     "2026-12-15": 1,
-    "2026-12-16": 9
+    "2026-12-16": 9,
+    "2026-12-17": 1
   },
   "todayProblems": [
-    "Sum Root to Leaf Numbers",
-    "Pseudo-Palindromic Paths in a Binary Tree",
-    "Maximum Level Sum of a Binary Tree",
-    "Deepest Leaves Sum",
-    "Find Bottom Left Tree Value",
-    "Maximum Binary Tree",
-    "All Nodes Distance K in Binary Tree",
-    "Combinations",
-    "Combination Sum III"
+    "Restore IP Addresses"
   ]
 }
