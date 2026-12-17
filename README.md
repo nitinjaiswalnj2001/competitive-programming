@@ -234,3 +234,4 @@
 | 232 | [Combination Sum III](./LeetCode/Medium/Combination%20Sum%20III) | [LeetCode](https://leetcode.com/problems/combination-sum-iii/) | Medium | 16 Dec 2026 | 11:24 pm |
 | 233 | [Restore IP Addresses](./LeetCode/Medium/Restore%20IP%20Addresses) | [LeetCode](https://leetcode.com/problems/restore-ip-addresses/) | Medium | 17 Dec 2026 | 09:16 pm |
 | 234 | [Beautiful Arrangement](./LeetCode/Medium/Beautiful%20Arrangement) | [LeetCode](https://leetcode.com/problems/beautiful-arrangement/) | Medium | 17 Dec 2026 | 09:21 pm |
+| 235 | [Partition to K Equal Sum Subsets](./LeetCode/Medium/Partition%20to%20K%20Equal%20Sum%20Subsets) | [LeetCode](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/) | Medium | 17 Dec 2026 | 09:34 pm |
