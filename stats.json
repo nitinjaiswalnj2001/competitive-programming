@@ -1,12 +1,12 @@
 {
-  "totalSolved": 236,
-  "currentStreak": 7,
+  "totalSolved": 237,
+  "currentStreak": 8,
   "maxStreak": 10,
-  "lastSyncDate": "2026-12-17",
-  "todayCount": 4,
+  "lastSyncDate": "2026-12-18",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 161,
+    "medium": 162,
     "hard": 0,
     "basic": 0
   },
@@ -246,7 +246,8 @@
     "LeetCode_Restore_IP_Addresses": true,
     "LeetCode_Beautiful_Arrangement": true,
     "LeetCode_Partition_to_K_Equal_Sum_Subsets": true,
-    "LeetCode_Maximum_Length_of_a_Concatenated_String_with_Unique_Characters": true
+    "LeetCode_Maximum_Length_of_a_Concatenated_String_with_Unique_Characters": true,
+    "LeetCode_Iterator_for_Combination": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -319,12 +320,10 @@
     "2026-12-14": 2,
     "2026-12-15": 1,
     "2026-12-16": 9,
-    "2026-12-17": 4
+    "2026-12-17": 4,
+    "2026-12-18": 1
   },
   "todayProblems": [
-    "Restore IP Addresses",
-    "Beautiful Arrangement",
-    "Partition to K Equal Sum Subsets",
-    "Maximum Length of a Concatenated String with Unique Characters"
+    "Iterator for Combination"
   ]
 }
