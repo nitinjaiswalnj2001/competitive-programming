@@ -237,3 +237,4 @@
 | 235 | [Partition to K Equal Sum Subsets](./LeetCode/Medium/Partition%20to%20K%20Equal%20Sum%20Subsets) | [LeetCode](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/) | Medium | 17 Dec 2026 | 09:34 pm |
 | 236 | [Maximum Length of a Concatenated String with Unique Characters](./LeetCode/Medium/Maximum%20Length%20of%20a%20Concatenated%20String%20with%20Unique%20Characters) | [LeetCode](https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/) | Medium | 17 Dec 2026 | 10:46 pm |
 | 237 | [Iterator for Combination](./LeetCode/Medium/Iterator%20for%20Combination) | [LeetCode](https://leetcode.com/problems/iterator-for-combination/) | Medium | 18 Dec 2026 | 11:21 am |
+| 238 | [Matchsticks to Square](./LeetCode/Medium/Matchsticks%20to%20Square) | [LeetCode](https://leetcode.com/problems/matchsticks-to-square/) | Medium | 18 Dec 2026 | 03:48 pm |

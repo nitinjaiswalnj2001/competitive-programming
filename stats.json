@@ -1,12 +1,12 @@
 {
-  "totalSolved": 237,
+  "totalSolved": 238,
   "currentStreak": 8,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-18",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 75,
-    "medium": 162,
+    "medium": 163,
     "hard": 0,
     "basic": 0
   },
@@ -247,7 +247,8 @@
     "LeetCode_Beautiful_Arrangement": true,
     "LeetCode_Partition_to_K_Equal_Sum_Subsets": true,
     "LeetCode_Maximum_Length_of_a_Concatenated_String_with_Unique_Characters": true,
-    "LeetCode_Iterator_for_Combination": true
+    "LeetCode_Iterator_for_Combination": true,
+    "LeetCode_Matchsticks_to_Square": true
   },
   "activityHistory": {
     "2026-09-01": 4,
@@ -321,9 +322,10 @@
     "2026-12-15": 1,
     "2026-12-16": 9,
     "2026-12-17": 4,
-    "2026-12-18": 1
+    "2026-12-18": 2
   },
   "todayProblems": [
-    "Iterator for Combination"
+    "Iterator for Combination",
+    "Matchsticks to Square"
   ]
 }
